@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d20">
+  <title>STARFALL — Space Shooter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars-bg"></div>
+  <header class="topbar">
+    <a class="logo" href="#"><span class="logo-mark">✦</span> STARFALL<span class="logo-dot">.</span></a>
+    <nav><a href="#game">Play</a><a href="#how-to-play">How to play</a></nav>
+    <a class="top-play" href="#game">PLAY NOW <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> ARCADE MISSION · INFINITE SPACE</div>
+        <h1>THE GALAXY<br>NEEDS A <em>HERO.</em></h1>
+        <p>Take control of your starfighter. Dodge enemy fire, destroy incoming ships and see how long you can survive.</p>
+        <a class="primary-btn" href="#game">LAUNCH GAME <span>→</span></a>
+        <div class="hero-stats">
+          <div><strong>01</strong><small>PLAYER</small></div>
+          <i></i><div><strong>∞</strong><small>ENEMIES</small></div>
+          <i></i><div><strong>100%</strong><small>ARCADE ACTION</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Space ship illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet"></div>
+        <div class="ship-art"><div class="ship-wing left"></div><div class="ship-body"><div class="cockpit"></div></div><div class="ship-wing right"></div><div class="ship-flame"></div></div>
+        <div class="floating-label label-a">✦ MISSION READY</div>
+        <div class="floating-label label-b">SECTOR 07 / DEEP SPACE</div>
+      </div>
+    </section>
+
+    <section class="game-section" id="game">
+      <div class="section-heading">
+        <div><span class="eyebrow">YOUR MISSION STARTS HERE</span><h2>ENTER THE <em>BATTLEZONE</em></h2></div>
+        <div class="online"><span></span> SYSTEM ONLINE</div>
+      </div>
+      <div class="game-shell">
+        <div class="game-topline"><span><b class="red-dot"></b> LIVE SIMULATION</span><span>STARFALL // V.1.0</span></div>
+        <div class="canvas-wrap">
+          <canvas id="gameCanvas" width="900" height="560" aria-label="Playable Space Shooter game"></canvas>
+          <div class="overlay" id="overlay">
+            <div class="overlay-card">
+              <div class="overlay-icon">✦</div>
+              <div class="eyebrow">PILOT, ARE YOU READY?</div>
+              <h3 id="overlayTitle">DEFEND THE GALAXY</h3>
+              <p id="overlayText">Destroy enemy ships. Avoid collisions. Survive as long as you can.</p>
+              <button class="primary-btn" id="startBtn">START MISSION <span>→</span></button>
+              <small>WASD / ARROWS TO MOVE · SPACE TO FIRE</small>
+            </div>
+          </div>
+        </div>
+        <div class="game-bottom">
+          <div class="hud-item"><small>SCORE</small><strong id="score">000000</strong></div>
+          <div class="hud-item"><small>LEVEL</small><strong id="level">01</strong></div>
+          <div class="hud-item"><small>HULL / LIVES</small><strong id="lives">♥ ♥ ♥</strong></div>
+          <button class="pause-btn" id="pauseBtn" disabled>Ⅱ PAUSE</button>
+        </div>
+      </div>
+      <div class="mobile-controls">
+        <div class="move-controls"><button data-key="left">◀</button><button data-key="right">▶</button></div>
+        <button class="fire-control" id="fireBtn">FIRE ✦</button>
+      </div>
+      <p class="game-note">Tip: Keep moving. Enemies get faster as your score increases.</p>
+    </section>
+
+    <section class="instructions" id="how-to-play">
+      <div><span class="eyebrow">FLIGHT MANUAL</span><h2>HOW TO <em>SURVIVE</em></h2></div>
+      <div class="instruction-grid">
+        <article><span class="step">01</span><div class="keycap">W A S D <small>or</small> ↑ ↓ ← →</div><h3>Move your ship</h3><p>Navigate through the battlefield and avoid incoming enemies.</p></article>
+        <article><span class="step">02</span><div class="keycap wide-key">SPACE</div><h3>Fire your blaster</h3><p>Hold the spacebar to fire at enemy ships and earn points.</p></article>
+        <article><span class="step">03</span><div class="keycap">P <small>to pause</small></div><h3>Stay alive</h3><p>You have three lives. Every enemy destroyed brings you closer to victory.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="logo" href="#">✦ STARFALL<span class="logo-dot">.</span></a><span>BUILT FOR THE LOVE OF ARCADE GAMES</span><span>© 2026 STARFALL</span></footer>
+  <script src="game.js"></script>
+</body>
+</html>
